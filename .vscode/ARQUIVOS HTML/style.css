@@ -2,10 +2,8 @@
 
 
 
-body{
 
-    background-color:yellowgreen;
-}
+
 
 .fontCor{
     color: white;
@@ -29,3 +27,9 @@ border-radius: 10%;
     
 }
 
+.geraldo{
+
+    width: 400px;
+
+    align-items: center;
+}
